@@ -1,0 +1,56 @@
+# Data (raw datasets)
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Experiment results (regeneratable)
+results/*
+!results/.gitkeep
+!results/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.sqlite3
+*.pkl
+*.pt
+*.pth
+*.ckpt
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+wandb/
+mlruns/
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Manuscript build artifacts
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.synctex.gz
+manuscript/_build/
