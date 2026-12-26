@@ -55,11 +55,14 @@ git commit -m "init: from research-template"
 ├── tools/, utils/               # 유틸
 │
 ├── manuscript/                  # 논문 작업
-│   ├── drafts/                 # 초안
-│   ├── figures/                # 그림
+│   ├── README.md               # 원고 폴더 정리 규칙 (제출 · 리비전 · 보관)
+│   ├── drafts/                 # 지금 원고 글 (최신본만)
+│   ├── figures/                # 지금 그림 (최신본만)
+│   ├── version/                # 만든 Word · PDF 와 만드는 도구
+│   ├── notes/                  # 지금 쓰는 메모
 │   ├── references/             # 참고문헌
-│   ├── notes/                  # 메모
-│   └── version/                # 버전 백업
+│   ├── submission/             # 저널 · 라운드별로 낸 것
+│   └── _archive/               # 옛것
 │
 ├── setup_baselines.sh           # baseline 자동 설치
 └── run_classification.{py,sh}   # 진입점 예시 (cls/fcst/ano 등)
@@ -76,7 +79,7 @@ git commit -m "init: from research-template"
 4. **tracked 영역**:
    - `splits/` (재현성을 위해)
    - `analysis/*.csv` (paper 결과 표는 항상 tracked)
-   - `manuscript/` (논문 작업 모두)
+   - `manuscript/` (비공개 저장소일 때만; 공개 저장소면 `.gitignore` 에 넣기)
 5. **`config.py`로 경로 중앙화**: 코드에 절대경로 박지 말 것.
 
 ## 📊 분석 결과 정리 규칙

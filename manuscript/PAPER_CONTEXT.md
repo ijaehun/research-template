@@ -55,6 +55,8 @@
 
 ## See also
 
+- `README.md` — 원고 폴더 정리 규칙
+- `submission/README.md` — 제출 이력
 - `drafts/` — 초안
 - `figures/` — 논문 그림
 - `references/` — 참고문헌 메모

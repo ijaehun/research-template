@@ -25,7 +25,7 @@ project/
 │   └── studies/       # Auxiliary studies
 ├── analysis/          # Result CSVs + paper tables
 ├── results/           # Experimental outputs (gitignore)
-├── manuscript/        # Paper work
+├── manuscript/        # Paper work (folder rules: manuscript/README.md)
 └── run_<task>.{py,sh} # Task entry points
 ```
 
@@ -62,7 +62,7 @@ bash run_classification.sh
 
 - Don't modify `splits/*.txt` files lightly — they define the official benchmark
 - `results/` files can be regenerated, but `analysis/results/` are paper-bound, treat carefully
-- `manuscript/version/` keeps point-in-time backups; don't delete without confirming
+- Manuscript folder: follow `manuscript/README.md` (submission rounds, revisions, archive). Edit only `drafts/` and `figures/`; never edit a submitted round in `submission/`; move old files to `manuscript/_archive/` instead of deleting
 - Long experiment runs: prefer background jobs + log files over interactive
 
 ## Memory anchors
